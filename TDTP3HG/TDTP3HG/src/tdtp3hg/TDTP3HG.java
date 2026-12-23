@@ -14,7 +14,7 @@ public class TDTP3HG {
             try {
                 d = LocalDate.parse(sc.nextLine().trim());
             } catch (DateTimeParseException e) {
-                System.out.println("Date invalide.");
+                System.out.println("Date invalide veuillez modifiez.");
             }
         }
         return d;
